@@ -47,8 +47,8 @@
         "web.assets_frontend": ["dms/static/src/js/dms_portal_tour.js"],
     },
     "demo": [
-        "demo/res_users.xml",
         "demo/access_group.xml",
+        "demo/res_users.xml",
         "demo/category.xml",
         "demo/tag.xml",
         "demo/storage.xml",
